@@ -12,7 +12,7 @@ Consistent Hashing 알고리즘을 학습하고 실제 API Gateway 라우팅에 
 ### 2. 다양한 해시 함수 지원
 - SimpleHash (hashCode)
 - MurmurHash3 (Guava)
-- MD5~~~~
+- MD5
 - SHA-256
 
 ### 3. HTTP API Gateway 시뮬레이터
@@ -27,7 +27,6 @@ Consistent Hashing 알고리즘을 학습하고 실제 API Gateway 라우팅에 
 - 가상 노드 개수별 분산 품질 비교
 
 ## 프로젝트 구조
-~~~~
 ```
 src/main/kotlin/com/kangfru/
 ├── hash/
